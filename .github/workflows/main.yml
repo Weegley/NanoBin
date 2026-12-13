@@ -1,4 +1,4 @@
-name: Build & Release NanoBin
+name: Build and Release
 
 permissions:
   contents: write
@@ -7,6 +7,7 @@ on:
   push:
     branches: [ main ]
     paths-ignore:
+      - 'docs/**'
       - '**/*.md'
       - '**/*.txt'
       - 'LICENSE'
