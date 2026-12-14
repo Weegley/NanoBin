@@ -43,3 +43,7 @@ Open `NanoBin.sln` and build the solution in Release configuration.
 - [Report an issue](https://github.com/Weegley/NanoBin/issues)
 
 The bilingual website is published from `main:/docs`. Website changes are excluded from the application build workflow.
+
+## License
+
+Free and open source under the [MIT license](LICENSE).
