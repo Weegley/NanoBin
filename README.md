@@ -4,6 +4,8 @@
 
 **[Download for Windows](https://github.com/Weegley/NanoBin/releases/latest)** · **[Website](https://weegley.github.io/NanoBin/)** · **[Русский](README_RU.md)**
 
+Guides: [How to automatically empty the Windows Recycle Bin by size](https://weegley.github.io/NanoBin/automatic-recycle-bin-cleanup/).
+
 NanoBin is a lightweight Windows Forms utility that monitors the Windows Recycle Bin in real time and automatically empties it when its total size exceeds a configurable threshold. It runs in the system tray and supports English and Russian.
 
 ![NanoBin Recycle Bin monitor with file count, total size and automatic cleanup settings](https://github.com/user-attachments/assets/e4ae68eb-f625-4fe7-87b1-708765870720)

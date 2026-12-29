@@ -4,6 +4,8 @@
 
 **[Скачать для Windows](https://github.com/Weegley/NanoBin/releases/latest)** · **[Сайт](https://weegley.github.io/NanoBin/ru/)** · **[English](README.md)**
 
+Руководства: [Как автоматически очищать корзину Windows по размеру](https://weegley.github.io/NanoBin/ru/automatic-recycle-bin-cleanup/).
+
 NanoBin — компактная утилита Windows Forms для мониторинга корзины Windows в реальном времени и её автоматической очистки при превышении заданного размера. Работает в системном трее, поддерживает русский и английский языки.
 
 ![NanoBin: количество файлов в корзине, общий размер и настройки автоматической очистки](https://github.com/user-attachments/assets/c1ec23f2-b415-419d-864d-ce5d6336dc69)
